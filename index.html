@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="BazaarPro enterprise ecommerce platform with admin-managed catalog and referral commerce." />
+    <title>BazaarPro | Enterprise Ecommerce</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <header class="site-header">
+      <div class="announcement">
+        <span>11.11 Mega Week is live</span>
+        <strong>Free delivery over Rs. 4,999 plus 2-level referral rewards on every completed order.</strong>
+      </div>
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="BazaarPro home">
+          <span class="brand-mark">B</span>
+          <span>BazaarPro</span>
+        </a>
+        <div class="search-cluster" role="search">
+          <select id="categorySelect" aria-label="Search category">
+            <option>All Categories</option>
+            <option>Electronics</option>
+            <option>Fashion</option>
+            <option>Beauty</option>
+            <option>Home</option>
+            <option>Grocery</option>
+          </select>
+          <input id="searchInput" type="search" placeholder="Search phones, fashion, appliances..." autocomplete="off" />
+          <button id="searchButton" class="icon-button search-button" aria-label="Search"><span>&#8981;</span></button>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-button" data-route="notifications" aria-label="Notifications"><span>!</span><em id="notificationCount">6</em></button>
+          <button class="icon-button" data-route="wishlist" aria-label="Wishlist"><span>&hearts;</span><em id="wishlistCount">0</em></button>
+          <button class="icon-button" data-route="cart" aria-label="Shopping cart"><span>Cart</span><em id="cartCount">0</em></button>
+          <button class="account-pill" data-route="profile" aria-label="User account"><span class="avatar">SA</span><span>Account</span></button>
+        </div>
+      </nav>
+      <div class="quick-nav">
+        <a href="#category">Categories</a>
+        <a href="#deals">Flash Sale</a>
+        <a href="#referrals">Referral Program</a>
+        <a href="#wallet">Wallet</a>
+        <a href="#withdrawals">Withdrawals</a>
+        <a href="#orders">Orders</a>
+        <a href="#admin">Admin Console</a>
+        <a href="#reports">Reports</a>
+      </div>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <template id="skeleton-template">
+      <article class="product-card skeleton-card">
+        <div class="skeleton media"></div>
+        <div class="skeleton line wide"></div>
+        <div class="skeleton line"></div>
+        <div class="skeleton line short"></div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
